@@ -1,0 +1,9 @@
+1=git init
+2= fit config --global user.name "favas1f"
+3=git config --global user.email "emailid"
+4= git config --list     (q)
+5= git status 
+6= gid add -A  / git add oip.jpg index.html
+7= git commit -m "message"
+8= git remote add "name" "path"
+9= git push "name" master

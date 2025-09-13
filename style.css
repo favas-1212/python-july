@@ -1,0 +1,17 @@
+.main{
+    width: 100%;
+    height: 600px;
+    background-image: url("OIP.jpeg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+
+
+}
+
+.container{
+    width: 100%;
+    height:700px ;
+    background-color: blue;
+
+}
